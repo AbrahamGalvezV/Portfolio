@@ -1,5 +1,9 @@
 import { useEffect, useRef, useState } from "react";
-import { buildQuery, getJobs, RESULTS_PER_PAGE } from "../services/jobs.service";
+import {
+  buildQuery,
+  getJobs,
+  RESULTS_PER_PAGE
+} from "../Services/jobs.service";
 
 const EMPTY_FILTERS = { technology: "", location: "", experienceLevel: "" };
 const DEBOUNCE_MS = 400;
