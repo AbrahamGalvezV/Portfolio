@@ -3,7 +3,7 @@ import { flushSync } from "react-dom";
 import guess_pokemon from "../../assets/img/guess_pokemon.png";
 import devJobs from "../../assets/img/DevJobs.png";
 import mastermain from "../../assets/img/Mastermain.png";
-import skateSchool from "../../assets/img/Scate_School.png";
+// import skateSchool from "../../assets/img/Scate_School.png";
 import tattooStudio from "../../assets/img/Tattoo_Studio.png";
 import { Card } from "../Card/Card";
 import styles from "./Projects.module.css";
@@ -53,36 +53,36 @@ const projects = [
     demo: "https://abrahamgalvezv.github.io/Pokemon_Guesser/",
     type: "Frontend",
   },
-  {
-    id: 3,
-    title: "Skate School",
-    image: skateSchool,
-    description:
-      "Gestión de citas para una escuela de skate con roles y personalización visual.",
-    longDescription:
-      "Aplicación Full Stack con frontend en React + Redux y una API REST propia en Node.js, Express, TypeScript y TypeORM sobre MySQL. Cada rol (admin, profesor y cliente) tiene sus propios permisos para gestionar usuarios y citas, y cada usuario puede cambiar el fondo y los colores de la interfaz solo para su cuenta.",
-    technologies: [
-      "react",
-      "redux",
-      "javascript",
-      "bootstrap",
-      "node",
-      "express",
-      "typescript",
-      "typeorm",
-      "mysql",
-    ],
-    features: [
-      "Autenticación JWT",
-      "Roles y permisos",
-      "Validación de citas",
-      "Temas por usuario",
-      "API REST propia",
-    ],
-    github: "https://github.com/AbrahamGalvezV/Skate_School_Frontend",
-    demo: "https://abrahamgalvezv.github.io/Skate_School_Frontend/",
-    type: "Full Stack",
-  },
+  // {
+  //   id: 3,
+  //   title: "Skate School",
+  //   image: skateSchool,
+  //   description:
+  //     "Gestión de citas para una escuela de skate con roles y personalización visual.",
+  //   longDescription:
+  //     "Aplicación Full Stack con frontend en React + Redux y una API REST propia en Node.js, Express, TypeScript y TypeORM sobre MySQL. Cada rol (admin, profesor y cliente) tiene sus propios permisos para gestionar usuarios y citas, y cada usuario puede cambiar el fondo y los colores de la interfaz solo para su cuenta.",
+  //   technologies: [
+  //     "react",
+  //     "redux",
+  //     "javascript",
+  //     "bootstrap",
+  //     "node",
+  //     "express",
+  //     "typescript",
+  //     "typeorm",
+  //     "mysql",
+  //   ],
+  //   features: [
+  //     "Autenticación JWT",
+  //     "Roles y permisos",
+  //     "Validación de citas",
+  //     "Temas por usuario",
+  //     "API REST propia",
+  //   ],
+  //   github: "https://github.com/AbrahamGalvezV/Skate_School_Frontend",
+  //   demo: "https://abrahamgalvezv.github.io/Skate_School_Frontend/",
+  //   type: "Full Stack",
+  // },
   {
     id: 4,
     title: "Tattoo Studio",

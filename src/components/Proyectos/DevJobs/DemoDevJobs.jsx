@@ -1,6 +1,6 @@
-import { JobCard } from "./components/JobCard/JobCard";
-import { Pagination } from "./components/Pagination/Pagination";
-import { Search } from "./components/Search/Search";
+import { JobCard } from "./Components/JobCard/JobCard";
+import { Pagination } from "./Components/Pagination/Pagination";
+import { Search } from "./Components/Search/Search";
 import { useJobs } from "./Hooks/useJons";
 import styles from "./DemoDevJobs.module.css";
 
