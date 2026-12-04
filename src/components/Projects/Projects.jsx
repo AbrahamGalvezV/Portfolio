@@ -30,6 +30,7 @@ const projects = [
     ],
     github: "https://github.com/AbrahamGalvezV/DevJobs",
     demo: "https://abrahamgalvezv.github.io/DevJobs/",
+    live: "#live-devjobs",
     type: "Frontend",
   },
   {
@@ -51,6 +52,7 @@ const projects = [
     ],
     github: "https://github.com/AbrahamGalvezV/Pokemon_Guesser",
     demo: "https://abrahamgalvezv.github.io/Pokemon_Guesser/",
+    live: "#live-pokemon",
     type: "Frontend",
   },
   // {
@@ -131,6 +133,7 @@ const projects = [
     ],
     github: "https://github.com/AbrahamGalvezV/Mastermind",
     demo: "https://abrahamgalvezv.github.io/Mastermind/",
+    live: "#live-mastermind",
     type: "Frontend",
   },
 ];
